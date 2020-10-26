@@ -15,5 +15,3 @@
 [[Advanced configuration|Advanced-configuration:-adapting-Distributed-Fiji-to-suit-your-needs-better]]
 
 [[AWS hygiene scripts]]
-
-[[Versions]]
